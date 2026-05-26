@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "144263136953",
+    "project_id": "harpia-6a99c",
+    "storage_bucket": "harpia-6a99c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:144263136953:android:7258d6054a56988596fd68",
+        "android_client_info": {
+          "package_name": "com.example.harpia"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAE0StW9OW5c_0iKQjYtqX8nQnRRu6Uc_g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
